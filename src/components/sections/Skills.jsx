@@ -226,7 +226,7 @@ const Skills = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.4 }}
         >
-          — Toolkit
+          Toolkit
         </Eyebrow>
         <Title
           initial={{ opacity: 0, y: 20 }}
@@ -242,7 +242,7 @@ const Skills = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
         >
-          A production-tested stack across web, mobile, backend, data and AI — the
+          A production-tested stack across web, mobile, backend, data and AI, the
           tools I reach for when shipping real systems for real users.
         </Desc>
 

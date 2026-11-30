@@ -61,7 +61,7 @@ const Home = () => {
         <title>Kasasa Livingstone Trevor | Hire a Full Stack Software Engineer in Uganda</title>
         <meta
           name="description"
-          content="Hire Kasasa Livingstone Trevor — a full-stack software engineer in Kampala, Uganda. I build custom web systems, SaaS platforms, mobile apps and AI solutions in Vue.js, Laravel, React, FastAPI and Python."
+          content="Hire Kasasa Livingstone Trevor, a full-stack software engineer in Kampala, Uganda. I build AI agents, custom web systems, SaaS platforms and mobile apps with LangGraph, FastAPI, NestJS, Laravel, Vue.js and React."
         />
         <link rel="canonical" href="https://kasasalivingstonetrevor.me" />
       </Helmet>

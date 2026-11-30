@@ -304,7 +304,7 @@ const Services = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.4 }}
         >
-          — Services
+          Services
         </Eyebrow>
         <Title
           initial={{ opacity: 0, y: 20 }}
@@ -321,7 +321,7 @@ const Services = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
         >
           Need a website, a custom system, a mobile app or an AI-powered platform?
-          These are the things I ship to production for clients — designed, coded,
+          These are the things I ship to production for clients: designed, coded,
           deployed and maintained end-to-end.
         </Desc>
 

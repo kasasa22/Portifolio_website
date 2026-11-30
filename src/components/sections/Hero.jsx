@@ -333,7 +333,7 @@ const Hero = () => {
           <HeroInnerContainer>
             <HeroLeftContainer>
               <motion.div {...headTextAnimation}>
-                <Eyebrow>Available for new projects — remote & Kampala</Eyebrow>
+                <Eyebrow>Available for new projects: remote & Kampala</Eyebrow>
                 <Title>
                   Hi, I'm <span>{Bio.name}</span>
                 </Title>
@@ -356,8 +356,8 @@ const Hero = () => {
                 <SubTitle>{Bio.description}</SubTitle>
                 <RoleBadges>
                   <RoleBadge>🇺🇬 Kampala, Uganda</RoleBadge>
-                  <RoleBadge>🏢 Currently at HoneyComb Technologies</RoleBadge>
-                  <RoleBadge>🎓 BSc Software Engineering — Makerere University</RoleBadge>
+                  <RoleBadge>🏢 Currently at Grow Factory &amp; HoneyComb Technologies</RoleBadge>
+                  <RoleBadge>🎓 BSc Software Engineering, Makerere University</RoleBadge>
                   <RoleBadge>💼 Open to freelance & full-time roles</RoleBadge>
                 </RoleBadges>
               </motion.div>
@@ -375,7 +375,7 @@ const Hero = () => {
               <motion.div {...headContentAnimation}>
                 <Tilt options={{ max: 12, scale: 1.02, speed: 400 }}>
                   <ImgFrame>
-                    <Img src={HeroImg} alt="Kasasa Livingstone Trevor — Full Stack Software Engineer in Uganda" />
+                    <Img src={HeroImg} alt="Kasasa Livingstone Trevor, Full Stack Software Engineer in Uganda" />
                   </ImgFrame>
                 </Tilt>
               </motion.div>

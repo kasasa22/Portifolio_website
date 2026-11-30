@@ -115,7 +115,7 @@ const Projects = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
           style={{ marginBottom: "40px" }}
         >
-          Live production systems — SaaS platforms, corporate websites, IoT dashboards
+          Live production systems: SaaS platforms, corporate websites, IoT dashboards
           and AI pipelines shipped for real merchants, schools, governments and networks.
         </Desc>
 
