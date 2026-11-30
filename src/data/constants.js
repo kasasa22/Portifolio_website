@@ -38,7 +38,7 @@ export const Bio = {
     "Software engineer building production systems across AI, government and SaaS. AI Agent Developer (Full Stack) at Grow Factory, a UK agentic AI company, working with LangGraph, FastAPI, NestJS and Next.js on Kubernetes. Full Stack Software Engineer at HoneyComb Technologies, where I am a main contributor to a national government procurement platform (2,400+ commits across 11 microservices) and lead its code documentation and user manuals. I ship systems used by real merchants, schools, governments and IoT networks, not demos.",
   github: "https://github.com/kasasa22",
   resume:
-    "https://docs.google.com/document/d/1dgizH7IhFR4ikEgj7OTETcu-RmAC9rcO/edit?usp=sharing&ouid=104262005523127815803&rtpof=true&sd=true",
+    "https://drive.google.com/file/d/1rBxzZJEy5_Us8qnqsTOpvE50iGbkZw0L/view?usp=sharing",
   linkedin: "https://linkedin.com/in/kasasatrevor",
   twitter: "https://twitter.com/KasasaLivingstone",
   insta: "https://www.instagram.com/kasasatrevor/",
