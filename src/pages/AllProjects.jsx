@@ -79,6 +79,8 @@ const FilterSection = styled.div`
 
 const ToggleButtonGroup = styled.div`
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   border: 1.5px solid ${({ theme }) => theme.primary};
   color: ${({ theme }) => theme.primary};
   font-size: 16px;
@@ -92,7 +94,11 @@ const ToggleButtonGroup = styled.div`
   }
 `;
 
-const ToggleButton = styled.div`
+const ToggleButton = styled.button`
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
   padding: 10px 20px;
   cursor: pointer;
   transition: all 0.3s ease;
@@ -105,8 +111,8 @@ const ToggleButton = styled.div`
     padding: 8px 12px;
   }
 
-  ${({ active, theme }) =>
-    active &&
+  ${({ $active, theme }) =>
+    $active &&
     `
     background: ${theme.primary};
     color: white;
@@ -115,11 +121,6 @@ const ToggleButton = styled.div`
       background: ${theme.primary};
     }
   `}
-`;
-
-const Divider = styled.div`
-  width: 1px;
-  background: ${({ theme }) => theme.primary + "40"};
 `;
 
 const ProjectCount = styled.div`
@@ -141,6 +142,15 @@ const CardContainer = styled(motion.div)`
   gap: 28px;
   flex-wrap: wrap;
 `;
+
+const FILTERS = [
+  { value: "all", label: "All" },
+  { value: "government", label: "Government" },
+  { value: "saas", label: "SaaS" },
+  { value: "ai", label: "AI" },
+  { value: "data", label: "Data" },
+  { value: "web app", label: "Web apps" },
+];
 
 const pageVariants = {
   initial: { opacity: 0 },
@@ -183,19 +193,17 @@ const AllProjects = () => {
 
         <FilterSection>
           <ToggleButtonGroup>
-            <ToggleButton
-              active={toggle === "all"}
-              onClick={() => setToggle("all")}
-            >
-              ALL
-            </ToggleButton>
-            <Divider />
-            <ToggleButton
-              active={toggle === "web app"}
-              onClick={() => setToggle("web app")}
-            >
-              WEB APPS
-            </ToggleButton>
+            {FILTERS.map(({ value, label }) => (
+              <ToggleButton
+                key={value}
+                type="button"
+                $active={toggle === value}
+                aria-pressed={toggle === value}
+                onClick={() => setToggle(value)}
+              >
+                {label}
+              </ToggleButton>
+            ))}
           </ToggleButtonGroup>
         </FilterSection>
 

@@ -376,6 +376,8 @@ const ProjectDetail = () => {
             <Title variants={itemVariants}>{project.title}</Title>
             {project.subtitle && <Subtitle variants={itemVariants}>{project.subtitle}</Subtitle>}
             <DateText>{project.date}</DateText>
+            {project.role && <DateText>My role: {project.role}</DateText>}
+            {project.status && <DateText>{project.status}</DateText>}
 
             <TagsContainer variants={itemVariants}>
               {project.tags.map((tag, index) => (

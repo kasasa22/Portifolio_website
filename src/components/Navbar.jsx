@@ -56,11 +56,11 @@ const NavItems = styled.ul`
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 32px;
+  gap: 28px;
   padding: 0 6px;
   list-style: none;
 
-  @media screen and (max-width: 768px) {
+  @media screen and (max-width: 1024px) {
     display: none;
   }
 `;
@@ -84,7 +84,7 @@ const ButtonContainer = styled.div`
   gap: 12px;
   padding: 0 6px;
 
-  @media screen and (max-width: 768px) {
+  @media screen and (max-width: 1024px) {
     display: none;
   }
 `;
@@ -143,7 +143,7 @@ const MobileIcon = styled.div`
     background: ${({ theme }) => theme.card_light};
   }
 
-  @media screen and (max-width: 768px) {
+  @media screen and (max-width: 1024px) {
     display: flex;
   }
 `;
@@ -249,9 +249,10 @@ const Navbar = () => {
 
         <NavItems>
           <NavLink href="/#About" onClick={(e) => handleNavClick(e, "About")}>About</NavLink>
-          <NavLink href="/#Services" onClick={(e) => handleNavClick(e, "Services")}>Services</NavLink>
-          <NavLink href="/#Projects" onClick={(e) => handleNavClick(e, "Projects")}>Projects</NavLink>
           <NavLink href="/#Experience" onClick={(e) => handleNavClick(e, "Experience")}>Experience</NavLink>
+          <NavLink href="/#Projects" onClick={(e) => handleNavClick(e, "Projects")}>Projects</NavLink>
+          <NavLink href="/#Activity" onClick={(e) => handleNavClick(e, "Activity")}>Activity</NavLink>
+          <NavLink href="/#Services" onClick={(e) => handleNavClick(e, "Services")}>Services</NavLink>
           <NavLink href="/#Skills" onClick={(e) => handleNavClick(e, "Skills")}>Skills</NavLink>
           <NavLink href="/#Contact" onClick={(e) => handleNavClick(e, "Contact")}>Contact</NavLink>
         </NavItems>
@@ -280,14 +281,17 @@ const Navbar = () => {
                 <MobileNavLink href="/#About" onClick={(e) => handleNavClick(e, "About")}>
                   About
                 </MobileNavLink>
-                <MobileNavLink href="/#Services" onClick={(e) => handleNavClick(e, "Services")}>
-                  Services
+                <MobileNavLink href="/#Experience" onClick={(e) => handleNavClick(e, "Experience")}>
+                  Experience
                 </MobileNavLink>
                 <MobileNavLink href="/#Projects" onClick={(e) => handleNavClick(e, "Projects")}>
                   Projects
                 </MobileNavLink>
-                <MobileNavLink href="/#Experience" onClick={(e) => handleNavClick(e, "Experience")}>
-                  Experience
+                <MobileNavLink href="/#Activity" onClick={(e) => handleNavClick(e, "Activity")}>
+                  Activity
+                </MobileNavLink>
+                <MobileNavLink href="/#Services" onClick={(e) => handleNavClick(e, "Services")}>
+                  Services
                 </MobileNavLink>
                 <MobileNavLink href="/#Skills" onClick={(e) => handleNavClick(e, "Skills")}>
                   Skills

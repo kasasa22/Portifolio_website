@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense, lazy } from "react";
 import styled from "styled-components";
 import { Bio, stats } from "../../data/constants";
 import Typewriter from "typewriter-effect";
@@ -11,7 +11,9 @@ import {
   headContentAnimation,
   headTextAnimation,
 } from "../../utils/motion";
-import StarCanvas from "../canvas/Stars";
+
+// three.js is large: load it after the text is on screen.
+const StarCanvas = lazy(() => import("../canvas/Stars"));
 
 const HeroContainer = styled.section`
   display: flex;
@@ -325,7 +327,9 @@ const Hero = () => {
     <div id="About">
       <HeroContainer>
         <HeroBg>
-          <StarCanvas />
+          <Suspense fallback={null}>
+            <StarCanvas />
+          </Suspense>
           <HeroBgAnimation />
         </HeroBg>
 
@@ -338,7 +342,7 @@ const Hero = () => {
                   Hi, I'm <span>{Bio.name}</span>
                 </Title>
                 <TextLoop>
-                  I build
+                  Work with me as:
                   <Span>
                     <Typewriter
                       options={{
@@ -355,10 +359,8 @@ const Hero = () => {
                 <Tagline>{Bio.tagline}</Tagline>
                 <SubTitle>{Bio.description}</SubTitle>
                 <RoleBadges>
-                  <RoleBadge>🇺🇬 Kampala, Uganda</RoleBadge>
-                  <RoleBadge>🏢 Currently at Grow Factory &amp; HoneyComb Technologies</RoleBadge>
-                  <RoleBadge>🎓 BSc Software Engineering, Makerere University</RoleBadge>
-                  <RoleBadge>💼 Open to freelance & full-time roles</RoleBadge>
+                  <RoleBadge>Grow Factory and HoneyComb Technologies</RoleBadge>
+                  <RoleBadge>BSc Software Engineering, Makerere</RoleBadge>
                 </RoleBadges>
               </motion.div>
 

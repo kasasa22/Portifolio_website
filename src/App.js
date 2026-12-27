@@ -1,3 +1,4 @@
+import { Suspense, lazy } from "react";
 import styled, { ThemeProvider } from "styled-components";
 import { darkTheme } from "./utils/Themes";
 import Navbar from "./components/Navbar";
@@ -5,9 +6,10 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
 import { HelmetProvider } from "react-helmet-async";
 import Home from "./pages/Home";
-import ProjectDetail from "./pages/ProjectDetail";
-import AllProjects from "./pages/AllProjects";
 import ScrollToTop from "./components/ScrollToTop";
+
+const ProjectDetail = lazy(() => import("./pages/ProjectDetail"));
+const AllProjects = lazy(() => import("./pages/AllProjects"));
 
 const Body = styled.div`
   background-color: ${({ theme }) => theme.bg};
@@ -39,7 +41,9 @@ function App() {
           <ScrollToTop />
           <Navbar />
           <Body>
-            <AnimatedRoutes />
+            <Suspense fallback={null}>
+              <AnimatedRoutes />
+            </Suspense>
           </Body>
         </BrowserRouter>
       </ThemeProvider>
