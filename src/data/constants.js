@@ -1,27 +1,26 @@
 import exp2 from '../images/seeta.png'
 import educ1 from '../images/muk.png'
-import muk from '../images/muk2.jpeg'
-import kasasaPhoto from '../images/kasasa.jpeg'
-import airqo from '../images/airqo.png'
 import rental from '../images/rental.png'
 import car from '../images/car.jpeg'
 import travel from '../images/travel.jpeg'
-import app from '../images/app.png'
+import app from '../images/app.webp'
 import pham from '../images/pham.jpeg'
-import quickDuukaImg from '../images/quickduuka.png'
-import footballImg from '../images/football.png'
-import ecommerceImg from '../images/ecommerce.png'
-import schoolbookImg from '../images/schoolbook.png'
-import seetaleagueImg from '../images/seetaleague.png'
-import airqoBeaconImg from '../images/airqo-beacon.png'
-import aibosImg from '../images/aibos.png'
-import abasajjaImg from '../images/abasajja.png'
-import shopmanagerImg from '../images/hawali.png'
-import mastersSalonImg from '../images/master.png'
-import growFactoryImg from '../images/icon.png'
-import rimsImg from '../images/rims.png'
-// alias so existing experience entries continue to work
-const aibos = kasasaPhoto;
+import quickDuukaImg from '../images/quickduuka.webp'
+import footballImg from '../images/football.webp'
+import ecommerceImg from '../images/ecommerce.webp'
+import schoolbookImg from '../images/schoolbook.webp'
+import seetaleagueImg from '../images/seetaleague.webp'
+import airqoBeaconImg from '../images/airqo-beacon.webp'
+import aibosImg from '../images/aibos.webp'
+import shopmanagerImg from '../images/hawali.webp'
+import mastersSalonImg from '../images/master.webp'
+import rimsImg from '../images/rims.webp'
+import quickRentalsImg from '../images/quickrentals.webp'
+import abasajjaConstructionImg from '../images/abasajja-construction.webp'
+import casaModaImg from '../images/casamoda.webp'
+import starlightImg from '../images/starlight.webp'
+import egpImg from '../images/egp.webp'
+import growosImg from '../images/growos.webp'
 
 export const Bio = {
   name: "Kasasa Livingstone Trevor",
@@ -35,10 +34,11 @@ export const Bio = {
   tagline:
     "I build reliable AI agents, web systems and mobile apps for businesses, teams and governments.",
   description:
-    "Software engineer building production systems across AI, government and SaaS. AI Agent Developer (Full Stack) at Grow Factory, a UK agentic AI company, working with LangGraph, FastAPI, NestJS and Next.js on Kubernetes. Full Stack Software Engineer at HoneyComb Technologies, where I am a main contributor to a national government procurement platform (2,400+ commits across 11 microservices) and lead its code documentation and user manuals. I ship systems used by real merchants, schools, governments and IoT networks, not demos.",
+    "By day I work on Uganda's national e-procurement platform and on AI agents for a UK company. I also build and run my own SaaS products and business systems for shops, salons and landlords.",
   github: "https://github.com/kasasa22",
   resume:
     "https://drive.google.com/file/d/1rBxzZJEy5_Us8qnqsTOpvE50iGbkZw0L/view?usp=sharing",
+  gitlab: "https://gitlab.com/kasasa22",
   linkedin: "https://linkedin.com/in/kasasatrevor",
   twitter: "https://twitter.com/KasasaLivingstone",
   insta: "https://www.instagram.com/kasasatrevor/",
@@ -49,10 +49,10 @@ export const Bio = {
 };
 
 export const stats = [
-  { value: "4+", label: "Years shipping production software" },
-  { value: "15+", label: "Live systems built end-to-end" },
-  { value: "700+", label: "IoT sensors monitored in real time" },
-  { value: "2,400+", label: "Commits to a national government platform" },
+  { value: "1,700+", label: "Commits merged to a national government platform" },
+  { value: "15", label: "Live products and sites I built or contributed to" },
+  { value: "240+", label: "API endpoints in my own SaaS, Quick Duuka" },
+  { value: "4+", label: "Years building software" },
 ];
 
 export const services = [
@@ -67,7 +67,7 @@ export const services = [
     id: 1,
     title: "Mobile Apps (iOS + Android)",
     description:
-      "Cross-platform React Native + Expo apps with offline-first sync, secure auth, push notifications and a shared design system across dozens of screens.",
+      "Cross-platform React Native and Expo apps, and installable web apps that keep working offline, with secure sign-in and a shared design system.",
     tech: ["React Native", "Expo", "TypeScript", "PWA"],
   },
   {
@@ -173,97 +173,119 @@ export const skills = [
   },
 ];
 
+// Each role: one-line summary, headline numbers, then achievements grouped by theme.
 export const experiences = [
   {
     id: 4,
-    img: growFactoryImg,
     role: "AI Agent Developer (Full Stack)",
-    company: "Grow Factory (via B-Smart)",
+    company: "Grow Factory",
+    via: "via BO-SMART",
+    place: "Remote, UK",
     date: "Oct 2026 - Present",
-    desc: "Remote role on GrowOS, an agentic AI workspace, and Grow Talent, an AI hiring platform: about 20 microservices on Kubernetes with LangGraph agents, Supabase and Redis. Shipped around 100 commits across 10 repositories in two months, spanning the Next.js frontend, the NestJS recruitment API and the FastAPI AI service. Red-teamed the Kairos LLM hiring agent for prompt injection, discriminatory and illegal-role prompts and cross-conversation leakage, then shipped grounding fixes and patched a LangGraph CVE. Ran live cross-tenant authorization tests with Playwright and fixed an IDOR. Built admin-only, audited candidate data export (JSON and PDF) and deletion for UK GDPR, rebuilt the in-app PDF viewer and HR analytics charts, and wrote a 26-check Playwright suite passing on Chromium, Firefox and WebKit. Produced SOC 2 evidence and mapped all 30 company repositories into a platform architecture document.",
-    skills: [
-      "LangGraph",
-      "LLM Safety",
-      "FastAPI",
-      "NestJS",
-      "Next.js",
-      "TypeScript",
-      "Kubernetes",
-      "Playwright",
-      "SOC 2",
+    url: "https://growfactory.ai",
+    summary:
+      "I build product features across GrowOS, an agentic AI workspace, and Grow Talent, an AI hiring platform, from the database and API to the interface.",
+    metrics: [
+      { value: "~20", label: "microservices on Kubernetes" },
+      { value: "12", label: "repositories with merged work" },
     ],
-    doc: "",
+    highlights: [
+      { theme: "Support desk", text: "Rebuilt the customer support portal and extended its API with service-level clocks that pause and restart, duplicate ticket merging, saved replies, a notification inbox and analytics." },
+      { theme: "Analytics", text: "Built job site insights across three codebases: an embedded widget records visits, a NestJS service stores and counts them, and recruiters see the results in the Next.js app." },
+      { theme: "AI scoring", text: "Designed the screens that explain an AI assessment: score rings, a five-step work-style scale and the quotes behind each result." },
+      { theme: "Data privacy", text: "Built admin-only, audited candidate export to JSON and PDF with nested secrets removed, and deletion that also hides the candidate's applications and interviews." },
+      { theme: "Documents", text: "Replaced the browser's PDF preview with an in-app pdf.js viewer: zoom, page navigation, selectable text and keyboard shortcuts." },
+      { theme: "Hiring flow", text: "Improved job drafts, offers, application filters and hiring trend charts across the recruitment screens and API." },
+    ],
+    skills: ["Next.js", "NestJS", "FastAPI", "TypeScript", "Python", "PostgreSQL", "Supabase", "Kubernetes"],
   },
   {
     id: 0,
-    img: aibos,
     role: "Full Stack Software Engineer",
-    company: "HoneyComb Technologies Ltd",
+    company: "HoneyComb Technologies",
+    via: "e-GP 2.0, Government of Uganda",
+    place: "Kampala, hybrid",
     date: "Aug 2025 - Present",
-    desc: "Hybrid role on a national government electronic procurement platform: Laravel 13 / PHP 8.4, Vue 3 and Node.js microservices used by public entities, suppliers and oversight bodies nationwide. Main contributor to the Solicitation, Contract Management, Oversight and Standard Bidding Document services, with 2,400+ commits across 11 repositories. Designed HMAC-signed service-to-service authentication with nonce and replay checks. Built the bidding document engine (Node.js, Puppeteer, pdf-lib) and its PKI digital signing ledger with expiring signed URLs and certificate validation. Implemented contract management workflows as permission-gated state machines, the oversight assignment service with Kafka notifications, and fixes for concurrency and money-integrity defects (optimistic locking, idempotent fund returns). Lead for code documentation and user manuals across all modules (170+ documents) and provide rapid production support on every module.",
-    skills: [
-      "Laravel",
-      "PHP",
-      "Vue.js",
-      "Node.js",
-      "PostgreSQL",
-      "Kafka",
-      "Microservices",
-      "HMAC / PKI Security",
-      "Technical Documentation",
+    url: "https://egp.go.ug",
+    summary:
+      "I am one of the main contributors to the platform Uganda's public entities, suppliers and oversight bodies use to run government procurement. I work across the Vue interface and the services behind it.",
+    metrics: [
+      { value: "1,700+", label: "commits merged" },
+      { value: "10", label: "repositories" },
+      { value: "2nd", label: "largest contributor to the main interface" },
     ],
-    doc: "",
+    highlights: [
+      { theme: "Interface", text: "Led the oversight workspace in Vue 3 and Pinia: assigning auditors to entities and procurement files, delegation, clarification requests, dashboards and an audit trail." },
+      { theme: "File directory", text: "Created the procurement file directory, one place to follow a purchase from plan through requisition, solicitation and evaluation to contract." },
+      { theme: "Service trust", text: "Designed and built public-key request signing between three services, so calls made without a user are verified and cannot be replayed." },
+      { theme: "Shared editing", text: "Built conflict protection for bidding documents, so officers working on the same document cannot silently overwrite each other." },
+      { theme: "Public funds", text: "Built the flow that returns money to the procurement plan when a lot is cancelled, using locks and settlement records so retries stay safe." },
+      { theme: "Contracts", text: "Extended amendments, change orders, terminations and call-off orders with supplier review, committee voting and donor approval, and built their screens in both portals." },
+    ],
+    skills: ["Vue 3", "Vuetify", "Pinia", "Laravel 13", "PHP 8.4", "Node.js", "PostgreSQL", "PHPUnit"],
   },
   {
     id: 1,
-    img: aibos,
     role: "Software Engineer",
     company: "AIBOS-UG",
-    date: "Dec 2024 - March 2026",
-    desc: "Deployed AI agents with Dify + Ollama and built multimodal (text, image, audio, video) fact-verification systems using Google Gemini API and PyTorch. Developed FastAPI microservices with Clean Architecture and DDD; engineered ingestion pipelines processing 1,000+ social media URLs weekly with rate limiting and dead-letter queues. Built Neo4j network-analysis pipelines mapping misinformation propagation (influencer and bot detection, cluster analysis), contributing to a 40% reduction in misinformation reach. Created a React Native (Expo, TypeScript) app and interactive dashboards with Next.js, React 18, D3.js and Three.js for network-graph visualization. Deployed services on GCP (Cloud Run, Pub/Sub, Firestore, Cloud Tasks) with infrastructure managed in Terraform across staging and production.",
-    skills: [
-      "Python",
-      "FastAPI",
-      "React Native",
-      "Next.js",
-      "Neo4j",
-      "Google Cloud",
-      "Terraform",
-      "Gemini API",
+    place: "Kampala",
+    date: "Dec 2024 - Mar 2026",
+    url: "https://aibos.co.jp/ja",
+    summary:
+      "I built AI systems that check claims across text, images, audio and video, and trace how misinformation spreads.",
+    metrics: [
+      { value: "1,000+", label: "social URLs processed weekly" },
+      { value: "40%", label: "less misinformation reach (team result)" },
     ],
-    doc: "https://aibos.co.jp/ja",
+    highlights: [
+      { theme: "AI", text: "Deployed agents with Dify and Ollama, and multimodal fact-checking with Google Gemini and PyTorch." },
+      { theme: "Pipelines", text: "Engineered FastAPI ingestion with multi-tier rate limiting, job lifecycle tracking and dead-letter queues." },
+      { theme: "Graphs", text: "Built Neo4j analysis that finds influencers, bot networks and clusters, and shows how fast a claim travels." },
+      { theme: "Interfaces", text: "Shipped a React Native app and interactive network graphs in Next.js, D3.js and Three.js." },
+      { theme: "Cloud", text: "Ran services on Cloud Run, Pub/Sub and Firestore, with Terraform across staging and production." },
+    ],
+    skills: ["Python", "FastAPI", "Neo4j", "Gemini API", "React Native", "Next.js", "GCP", "Terraform"],
   },
   {
     id: 2,
-    img: airqo,
     role: "Software Engineer (Volunteer)",
     company: "AirQo",
-    date: "Jan 2025 - July 2025",
-    desc: "Built an IoT device-monitoring system from scratch with Python, Apache Airflow and PostgreSQL, achieving 99.5% real-time visibility across 700+ sensors. Engineered fault-tolerant ETL pipelines and optimized PostgreSQL with indexing and partitioning, reducing query latency by 60%. Built proactive alerting with automated root-cause diagnosis, cutting troubleshooting from 3 hours to 15 minutes and raising first-visit fix rate from 40% to 85%.",
-    skills: [
-      "Python",
-      "Apache Airflow",
-      "PostgreSQL",
-      "ETL Pipelines",
-      "IoT Monitoring",
+    place: "Kampala",
+    date: "Jan 2025 - Sep 2025",
+    url: "https://airqo.net/home",
+    summary:
+      "I was the main developer of Beacon, a monitoring platform that shows which air-quality devices have stopped reporting or are likely to fail.",
+    metrics: [
+      { value: "Hourly", label: "device health scoring" },
+      { value: "3", label: "layers: pipelines, API and dashboard" },
     ],
-    doc: "https://airqo.net/home",
+    highlights: [
+      { theme: "Pipelines", text: "Built Airflow pipelines that load device details and sensor readings from AirQo's API into PostgreSQL, with timeouts, retries and duplicate checks." },
+      { theme: "Device health", text: "Wrote jobs that score uptime and data completeness, and flag risk from battery, signal and uptime trends." },
+      { theme: "Platform API", text: "Built the Beacon service in AirQo's shared API repository with FastAPI and SQLModel, covering devices, sites and data transmission." },
+      { theme: "Dashboard", text: "Built the device list, map, device detail and site analytics pages in Next.js." },
+    ],
+    skills: ["Python", "Apache Airflow", "FastAPI", "PostgreSQL", "dbt", "Next.js"],
   },
   {
     id: 3,
-    img: muk,
     role: "Software Engineering Intern",
-    company: "Directorate for ICT Support (DICTS), Makerere University",
-    date: "May 2024 - Sept 2024",
-    desc: "Helped re-develop the Makerere University Single Sign-On (MAK-SSO), refactoring backend APIs to handle 10,000+ daily authentication requests with improved reliability. Redesigned webmail creation, student validation and recovery APIs with stricter validation and error handling; achieved 80% faster page loads and simplified authentication from 6 clicks to 2.",
-    skills: [
-      "PHP",
-      "Laravel",
-      "API Development",
-      "MySQL",
-      "Performance Optimization",
+    company: "DICTS, Makerere University",
+    place: "Kampala",
+    date: "May 2024 - Sep 2024",
+    url: "https://dicts.mak.ac.ug",
+    summary: "I helped rebuild the single sign-on that Makerere University logs in with.",
+    metrics: [
+      { value: "10,000+", label: "sign-in requests a day" },
+      { value: "80%", label: "faster page loads" },
+      { value: "6 → 2", label: "clicks to log in" },
     ],
-    doc: "https://dicts.mak.ac.ug",
+    highlights: [
+      { theme: "Backend", text: "Refactored the authentication APIs for reliability under daily load." },
+      { theme: "Accounts", text: "Redesigned webmail creation, student validation and recovery with stricter checks." },
+      { theme: "Mobile", text: "Raised successful mobile logins from 45% to 90%." },
+    ],
+    skills: ["PHP", "Laravel", "MySQL", "API design"],
   },
 ];
 
@@ -291,17 +313,13 @@ export const education = [
 // Architecture diagrams (Mermaid syntax) rendered inside project detail pages.
 export const architectureDiagrams = {
   quickDuuka: `graph TD
-    U["👤 Merchant (Mobile / PWA)"] -->|HTTPS + JWT| N[Nginx Reverse Proxy]
-    N --> V["Vue.js PWA (Offline-first)"]
-    N --> R["React Native + Expo App"]
-    N --> API["FastAPI REST API (235 endpoints)"]
-    API -->|Row-level tenant isolation| PG[(PostgreSQL 16)]
-    API --> Q[Queued Jobs]
-    subgraph Infrastructure
-      N
-      Cert[Certbot / Lets Encrypt]
-      Cert --> N
-    end`,
+    M["Merchant (web and mobile)"] --> N[Nginx]
+    C["Shopper (marketplace)"] --> N
+    N --> API["FastAPI (240+ endpoints)"]
+    API --> PG[(PostgreSQL 16)]
+    API <-->|payments and payouts| MM[Mobile money provider]
+    API --> SMS[SMS and email]
+    R[QuickRentals] -->|billing| API`,
   aibos: `graph LR
     S["Social Sources (1000+ URLs/week)"] --> Ing[FastAPI Ingestion]
     Ing --> DLQ[Dead-letter Queue]
@@ -313,27 +331,117 @@ export const architectureDiagrams = {
     W1 --> FS[(Firestore)]
     Dash --> User["👤 Analyst"]`,
   airqo: `graph TD
-    Sensors["700+ IoT Sensors"] -->|readings| ETL["Airflow ETL DAGs"]
-    ETL --> PG[(PostgreSQL indexed + partitioned)]
-    PG --> API[Monitoring REST API]
-    API --> Dash[Ops Dashboard]
-    ETL --> Alert["Alerting + RCA Engine"]
-    Alert -->|SMS / Email| Ops["👷 Field Engineer"]`,
+    A["AirQo device API"] --> ETL["Airflow pipelines"]
+    ETL --> PG[(PostgreSQL)]
+    PG --> H["Hourly health scoring"]
+    H --> PG
+    PG --> DBT["dbt reporting models"]
+    PG --> API["FastAPI service"]
+    API --> D["Next.js dashboard"]`,
 };
 
 export const projects = [
   {
+    id: 16,
+    flagship: true,
+    title: "e-GP 2.0",
+    subtitle: "Uganda's National e-Procurement Platform",
+    role: "Full-stack developer, one of the main contributors",
+    status: "Live at egp.go.ug and in active development.",
+    date: "Aug 2025 - Present",
+    description: "The system public entities, suppliers and oversight bodies in Uganda use to plan, tender, award and manage government contracts.",
+    fullDescription: `Government procurement moves public money through many hands: the entity that plans a purchase, the suppliers who bid, the committees that evaluate and the bodies that audit. e-GP 2.0 puts that whole chain on one platform, split into services that each own a stage.
+
+It is built by several teams. About half of my work is in the main interface, where I am the second-largest contributor and led the oversight screens. The rest is in the services behind it, mostly contract management, oversight, bidding documents and solicitation.`,
+    image: egpImg,
+    metrics: [
+      { value: "1,700+", label: "commits merged" },
+      { value: "10", label: "repositories" },
+      { value: "2nd", label: "largest contributor to the main interface" },
+    ],
+    tags: ["Vue 3", "Laravel 13", "Node.js", "PostgreSQL", "Pinia", "Vuetify"],
+    category: "government",
+    webapp: "https://egp.go.ug",
+    liveLinks: [{ label: "Live Site", url: "https://egp.go.ug" }],
+    features: [
+      { title: "Oversight Workspace", description: "Led this area of the interface: assigning auditors and investigators to entities and procurement files, assignment periods, delegation, clarification requests, dashboards and exports." },
+      { title: "Procurement File Directory", description: "Created the screen that follows a purchase from plan through requisition, solicitation and evaluation to contract, later backed by a register in the Planning service." },
+      { title: "Signed Service Requests", description: "Designed and built public-key request signing between the Solicitation, Requisition and Planning services, with expiry and replay checks." },
+      { title: "Conflict-Safe Editing", description: "Built protection for shared bidding documents, in the API and the interface: a save from an older copy is refused and names who saved last." },
+      { title: "Contract Workflows", description: "Extended amendments, change orders, terminations and call-off orders with supplier review, committee voting and donor no-objection, plus the screens in both portals." },
+      { title: "Contract Documents", description: "Created the feature that builds a contract from the tender and the winning bid, and extended a colleague's signing ledger to supplier and officer signatures." },
+    ],
+    techStack: [
+      { category: "Frontend", technologies: ["Vue 3", "Vuetify", "Pinia", "Vite"] },
+      { category: "Backend", technologies: ["Laravel 13", "PHP 8.4", "Node.js", "Express"] },
+      { category: "Database", technologies: ["PostgreSQL"] },
+      { category: "Testing", technologies: ["PHPUnit", "Vitest", "Jest"] },
+    ],
+    challenges: [
+      "Several officers edit one bidding document at once: saves are checked against the version each person started from, and clashes are refused with a clear message.",
+      "Cancelling a lot has to return its money exactly once, even when a job is retried: the flow uses row locks and settlement records across two services.",
+      "Background calls have no signed-in user to check, so each one carries a signature the receiving service can verify.",
+    ],
+    outcomes: [
+      "1,700+ commits merged across 10 repositories",
+      "Lead contributor to the oversight area, in both the interface and its service",
+    ],
+  },
+  {
+    id: 17,
+    flagship: true,
+    title: "GrowOS & Grow Talent",
+    subtitle: "Agentic AI Workspace and Hiring Platform",
+    role: "AI agent developer, full stack",
+    status: "GrowOS is live in beta at growfactory.ai.",
+    date: "Oct 2026 - Present",
+    description: "A UK platform where AI agents take on business work, including an agent that helps companies write roles and hire.",
+    fullDescription: `GrowOS interviews a business about how it runs, then builds AI agents to take on the work that slows it down. Grow Talent applies the same idea to recruitment.
+
+I work across the recruitment API, the embedded job widgets and the main app, and I rebuilt the support portal that staff use to help customers.`,
+    image: growosImg,
+    metrics: [
+      { value: "~20", label: "microservices" },
+      { value: "12", label: "repositories with merged work" },
+    ],
+    tags: ["Next.js", "NestJS", "FastAPI", "TypeScript", "Supabase", "Kubernetes"],
+    category: "ai",
+    webapp: "https://growfactory.ai",
+    liveLinks: [{ label: "Live Site", url: "https://growfactory.ai" }],
+    features: [
+      { title: "Support Platform", description: "Rebuilt the Next.js staff portal and extended the FastAPI ticket service with service levels, duplicate merging, saved replies, satisfaction ratings, exports and analytics." },
+      { title: "Job Site Insights", description: "Visits and applications recorded by an embeddable widget, counted by the API and shown to recruiters by period." },
+      { title: "Candidate Scoring Screens", description: "CV and compatibility scores, a five-step work-style scale and the quotes that support each result." },
+      { title: "Candidate Data Export", description: "Admin-only, audited export to JSON or a PDF report, with sensitive keys removed from nested data." },
+      { title: "In-App PDF Viewer", description: "Built on pdf.js so CVs look the same in every browser, with zoom, fit modes and keyboard control." },
+      { title: "Hiring Trends", description: "An area chart with selectable date ranges and totals for each period." },
+    ],
+    techStack: [
+      { category: "Frontend", technologies: ["Next.js", "TypeScript", "pdf.js"] },
+      { category: "Backend", technologies: ["NestJS", "Drizzle", "FastAPI"] },
+      { category: "Database", technologies: ["PostgreSQL", "Supabase"] },
+      { category: "Platform", technologies: ["Kubernetes", "ArgoCD", "Prometheus"] },
+    ],
+    challenges: [
+      "Measuring resolution time fairly: the clock pauses while a ticket waits on the customer and restarts if it is reopened",
+      "Counting job site visits from a widget that runs on other companies' websites",
+    ],
+    outcomes: [
+      "Merged work in 12 repositories across the frontend, APIs, widgets and support tools",
+    ],
+  },
+  {
     id: 0,
     title: "Quick Duuka",
     subtitle: "Multi-Tenant SaaS Platform for Merchants",
-    date: "2024 - Present",
-    description:
-      "A production multi-tenant SaaS platform for African merchants: mobile app, marketplace, PWA and a 235-endpoint backend, all live and serving real shops.",
-    fullDescription: `Quick Duuka is a full-featured multi-tenant SaaS platform designed to help small businesses in Uganda manage their operations efficiently. It provides comprehensive tools for inventory management, sales tracking, expense monitoring and financial reporting.
+    role: "Lead developer and operator",
+    date: "Aug 2025 - Present",
+    description: "A business platform for shops in East Africa: sales, stock, expenses, installments and a shared online marketplace with mobile money payments.",
+    fullDescription: `Quick Duuka helps small businesses run their shop and sell online. Owners manage stock, sales, staff and branches, and can list products on a marketplace where one customer order can span several shops.
 
-The system was built from the ground up with scalability and multi-tenancy in mind, allowing multiple shop owners to run their businesses independently while sharing the same infrastructure.`,
+I run the platform and wrote about 90% of its current codebase. Two colleagues contributed early on, including the first backend scaffold.`,
     image: quickDuukaImg,
-    tags: ["Vue.js", "FastAPI", "React Native", "PostgreSQL", "Docker", "Nginx"],
+    tags: ["FastAPI", "Vue 3", "React Native", "PostgreSQL", "Mobile Money", "Docker"],
     category: "saas",
     github: "https://github.com/kasasa22",
     webapp: "https://app.quickduuka.com/login",
@@ -344,85 +452,79 @@ The system was built from the ground up with scalability and multi-tenancy in mi
     ],
     diagramKey: "quickDuuka",
     features: [
-      { title: "Mobile Application (React Native/Expo)", description: "Full-featured cross-platform merchant management mobile app in React Native + Expo + TypeScript: secure multi-tenant auth, real-time inventory and financial tracking, multi-period reporting, 30+ reusable components across 31 screens." },
-      { title: "Web Platform & Backend", description: "Offline-first PWA with service workers and auto-update. FastAPI REST API with 235 endpoints covering products, sales, expenses, banking and multi-shop management with strict shop-level data isolation." },
-      { title: "Deployment & Infrastructure", description: "Containerized multi-service architecture behind Nginx, SSL via Certbot (Let’s Encrypt) with 6-hour auto-renewal, PostgreSQL 16 with health checks, persistent volumes and connection pooling." },
-      { title: "Security & DevOps", description: "Network isolation across proxy and backend networks, non-root containers, and webhook-driven deployment automation." },
+      { title: "Mobile Money and Payouts", description: "Marketplace checkout and subscriptions paid by mobile money, with payouts split per shop. Every callback is checked with the provider and applied only once." },
+      { title: "Installment Sales", description: "Payment schedules, guarantors, document capture, customer e-signing and PDF agreements." },
+      { title: "Branches and Shared Stock", description: "Owners run several shops, each branch keeps its own stock, and branch staff stay locked to their branch." },
+      { title: "Public Marketplace", description: "Shoppers browse across shops with one cart, which splits into an order per shop with prices set by the server." },
+      { title: "Vehicle Dealership Module", description: "Cost per vehicle and a 13-step sale wizard that ends in a signed agreement as a PDF." },
+      { title: "Merchant Mobile App", description: "A React Native and Expo app with 31 screens for sales, products, finances, expenses and reports. A colleague wired its first API connection." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Vue.js 3", "Pinia", "Tailwind CSS", "PWA"] },
-      { category: "Mobile", technologies: ["React Native 0.79", "Expo SDK 53", "TypeScript"] },
-      { category: "Backend", technologies: ["FastAPI", "Python", "SQLAlchemy"] },
+      { category: "Backend", technologies: ["FastAPI", "Python", "SQLAlchemy 2", "Alembic"] },
+      { category: "Web", technologies: ["Vue 3", "Vuetify 3", "Pinia", "PWA"] },
+      { category: "Mobile", technologies: ["React Native 0.81", "Expo SDK 54", "TypeScript"] },
       { category: "Database", technologies: ["PostgreSQL 16"] },
-      { category: "DevOps", technologies: ["Docker", "Nginx", "Certbot"] },
+      { category: "DevOps", technologies: ["Docker Compose", "Nginx", "GitHub Actions"] },
     ],
     challenges: [
-      "Secure multi-tenant data isolation without hurting performance",
-      "Offline-first PWA sync that survives flaky connectivity",
-      "Managing 30+ reusable components across 31 mobile screens",
+      "Payment callbacks can be repeated or forged: each one is re-checked with the provider and applied under a row lock.",
+      "One customer order can involve many shops, each owed a different amount after fees.",
     ],
     outcomes: [
-      "Live in production serving real merchants across Uganda",
-      "Offline-first mobile app with reliable data sync",
-      "Automated deployment pipeline with zero-downtime releases",
+      "Live web apps, marketplace and API with 240+ endpoints",
+      "Its billing also runs QuickRentals, a separate product for landlords",
     ],
   },
   {
-    id: 13,
-    title: "ShopManager",
-    subtitle: "Multi-Branch Retail & Repair OS",
-    date: "2025 - Present",
-    description:
-      "Production-grade multi-tenant retail OS for phone-repair and accessories shops: POS, inventory, repair pipeline and customer PWA behind one branded domain. Server-first Next.js 16 with real-time profit tracking.",
-    fullDescription: `A multi-tenant retail management system built solo, end-to-end, for phone-repair and accessories businesses in Uganda. Combines an offline-first POS, cross-branch inventory, a 3-stage repair pipeline and a public-facing storefront/PWA: all behind one branded domain.
+    id: 15,
+    title: "RIMS",
+    subtitle: "National Research & Innovation Management System",
+    role: "Full-stack developer, team of three",
+    status: "Live at rims.interlet.net.",
+    date: "Nov 2026 - Present",
+    description: "A national platform linking universities, regional innovation hubs, innovators, researchers, industry and funders in Uganda, built for Interlet Limited and the Ministry of ICT.",
+    fullDescription: `RIMS gives government a coordinating layer over the national research and innovation ecosystem: regional innovation hubs, programmes, accreditation, judging and national directories on one shared record that belongs to the innovator.
 
-Server-first Next.js 16 with React Server Components and Server Actions everywhere. No REST or GraphQL layer: the database is queried directly from RSC and Server Actions. Multi-tenant scoping is enforced in a Prisma client extension so tenant leaks are impossible from application code. Every money-touching write is wrapped in a transaction and emits a signed audit row.`,
-    image: shopmanagerImg,
-    tags: ["Next.js 16", "React 19", "Prisma", "PostgreSQL", "TypeScript", "PWA", "Tailwind"],
-    category: "saas",
-    github: "https://github.com/kasasa22/Multi-Branch-Business-Management-Platform",
-    webapp: "",
-    liveLinks: [
-      { label: "GitHub Repo", url: "https://github.com/kasasa22/Multi-Branch-Business-Management-Platform" },
-    ],
+I joined an existing Django and React codebase and built the Innovators Workspace module, then extended the hub, governance and account modules my teammates had started.`,
+    image: rimsImg,
+    tags: ["Django 6", "DRF", "React", "PostgreSQL", "GitHub Actions"],
+    category: "web app",
+    github: "https://github.com/kasasa22",
+    webapp: "https://rims.interlet.net",
+    liveLinks: [{ label: "Live Site", url: "https://rims.interlet.net" }],
     features: [
-      { title: "Offline-First POS", description: "Sales queue in Dexie/IndexedDB and drain to the server every 15s with retry and backoff, so cashiers keep transacting through internet drops." },
-      { title: "Unified Repair Pipeline", description: "Service request → branch quote → customer approves → tech assigned → delivered. Marking delivered writes a Sale (labour + parts with unitCost snapshots), records a Payment, decrements stock and recomputes loyalty in one transaction." },
-      { title: "Real Profit, Not Just Revenue", description: "unitCost snapshotted per SaleLine at write-time. Owner P&L uses SUM(COALESCE(sl.unitCost, p.unitCost, 0) * quantity) so historical rows still report sensible margins." },
-      { title: "Customer PWA Storefront", description: "Public catalogue, category filters, service-request intake with client-side compressed photo upload (≤1200px JPEG), pickup-or-delivery cart, and a unified /track view for orders, repairs and services with inline chat and Approve/Reject on quotes." },
-      { title: "Three-Tier Invite Auth", description: "SSA(1000) > Owner(800) > Manager(600) > Cashier(500) > Technician(400). Every permission checks target rank < actor rank. Users are invited via signed email links: no self-signup." },
-      { title: "Signed Audit Log", description: "Every money-touching write emits an audit row with entity, action, before/after, sensitivity and actorRank." },
+      { title: "Innovators Workspace", description: "Built the whole module, backend and screens: hub applications, team roles, projects, documents, meetings, funding, reports and portfolio." },
+      { title: "Sign-in and Sessions", description: "Google and Microsoft sign-in over OpenID Connect, email-code sign-in for event attendees, sessions users can review and revoke, and optional two-step sign-in." },
+      { title: "Meetings and Calendar", description: "Project meetings with invitations and reminders, and a personal calendar with a private subscription feed." },
+      { title: "Reports", description: "Project, portfolio and team reports in Excel, PDF and Word, limited to what the reader is allowed to see." },
+      { title: "Hub Admissions", description: "Extended approvals with stage time limits, overdue alerts and applicant tracking." },
+      { title: "Automated Delivery", description: "Set up GitHub Actions to test every pull request and deploy the main branch." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "PWA"] },
-      { category: "Backend", technologies: ["Server Actions", "NextAuth", "Nodemailer", "Prisma 6"] },
-      { category: "Database", technologies: ["PostgreSQL", "Prisma Client Extensions", "Hand-authored enum migrations"] },
-      { category: "Offline", technologies: ["Dexie", "IndexedDB", "Service Workers"] },
-      { category: "Storage", technologies: ["SeaweedFS"] },
+      { category: "Backend", technologies: ["Django 6", "Django REST Framework", "Python"] },
+      { category: "Frontend", technologies: ["React 18", "Vite", "Tailwind CSS"] },
+      { category: "Database", technologies: ["PostgreSQL 16"] },
+      { category: "Testing & Delivery", technologies: ["Playwright", "GitHub Actions"] },
     ],
     challenges: [
-      "Guaranteeing multi-tenant isolation in application code: solved with a Prisma client extension so tenant leaks are impossible by construction.",
-      "Collapsing 8 repair statuses to 4 with zero data loss: hand-authored SQL migration renaming enums and remapping every row via ALTER COLUMN ... USING (CASE ... END).",
-      "Making the customer PWA feel Stripe/Linear-level polished on a mid-range Android phone with sticky bottom-nav, tabular-nums prices, safe-area-inset padding and first-class empty/offline states.",
-      "Branch-scoped product visibility without breaking POS: OR match on addedByBranchId or inventoryItems.holdingBranchId, plus a Product.isListed toggle for the storefront.",
+      "Letting the workspace act on hub data without tying the modules together: they meet through plain-data contracts with a permission check on every call.",
+      "Stopping two reviewers from deciding the same approval stage at once, using row locks.",
     ],
     outcomes: [
-      "~35 Prisma models across tenancy, catalogue, inventory, sales, repairs, loyalty, chat and audit; zero REST endpoints.",
-      "~40 server actions, every money-touching one wrapped in prisma.$transaction and audit-logged.",
-      "Type-safe end-to-end: Prisma → server actions → RSC, no `any`.",
-      "Real gross-profit reporting from day one, not just revenue.",
+      "Sole author of the Innovators Workspace module",
+      "Pull requests are tested and deployed automatically",
     ],
   },
   {
     id: 14,
     title: "Masters Salon: Busiines Platform",
     subtitle: "Salon POS + Modular Financial Ledger",
-    date: "2025 - Present",
-    description:
-      "Live salon POS running as the first business module of Busiines, a modular-monolith financial platform where independent businesses post standardised rows to a central ledger the group owner watches in real time.",
-    fullDescription: `Masters Salon is the first business module of Busiines, a modular-monolith financial platform I built end-to-end. The core rule: every child module records its operations any way it likes, but must post standardised income and expense rows to a central ledger. That lets a haircut and a rent payment aggregate into the same "Total Income vs Expenses" view for the owner.
+    role: "Lead developer, with Brian Angoda",
+    date: "2026 - Present",
+    description: "A salon management system running on Busiines, a platform where several businesses post income and expenses to one shared ledger the owner can follow.",
+    fullDescription: `Masters Salon is the first business on Busiines, a platform for owners who run more than one business. Each business works its own way, but its income and expenses land in one shared ledger, so the owner sees the whole picture.
 
-One Laravel 12 codebase, structured as app/Core (Business, Finance, RBAC) plus app/Modules (Salon first). Two independent auth realms: mother dashboard on :80, Salon UI on :8080: share one users table, but role membership plus cookie-origin separation decide which realm a login is valid in. Full 8-service Docker Compose stack in production.`,
+Brian Angoda set up the initial architecture, the app shell and the first screens. I took over from there: the ledger, most of the backend, the reports, a second business module and production deployment.`,
     image: mastersSalonImg,
     tags: ["Vue 3", "Laravel 12", "PostgreSQL", "Redis", "Docker", "Vuetify", "Sanctum"],
     category: "saas",
@@ -433,198 +535,321 @@ One Laravel 12 codebase, structured as app/Core (Business, Finance, RBAC) plus a
       { label: "GitHub Repo", url: "https://github.com/kasasa22/busiines-platform" },
     ],
     features: [
-      { title: "Modular-Monolith Architecture", description: "One Laravel 12 codebase: app/Core (Business, Finance, RBAC) + app/Modules (Salon first). New modules add controllers, models and migrations without touching the core." },
-      { title: "Central Financial Ledger", description: "Salon operations post standardised income/expense rows to a shared financial_transactions table via a Core/Finance service. Future modules (rentals, transport, farm) feed the same ledger automatically: no rewrites." },
-      { title: "Two Auth Realms, One Users Table", description: "Mother dashboard on :80 and Salon UI on :8080 each have their own Sanctum token, cookie origin and login endpoint. Cross-login rejected with HTTP 422. A salon_manager cannot log into the mother portal." },
-      { title: "Reactive Filter → Summary → Table Pattern", description: "Every operational page follows one shape: ref<T[]> → computed filter → computed summaries → computed paged slice. New pages are written by rote instead of reinventing state." },
-      { title: "Full Salon Back Office", description: "Dashboard with 5 KPI cards + ApexCharts trends, payments with multi-facet filters, services and departments with per-service commissions, staff vs users (Casl abilities), expenses, commissions, weekly close, per-service/staff/department/branch reports and multi-branch scoping." },
-      { title: "Rebrand-in-One-File", description: "Business name comes from VITE_BUSINESS_NAME (index.html %VAR% substitution + themeConfig.js); logo is swapped by replacing public/images/image.png. New tenant = new env value + new PNG." },
+      { title: "Central Ledger", description: "Sales, expenses, rent and commission payouts post through one service that writes the entry and updates the balance in a single transaction." },
+      { title: "Salon Backend", description: "Payments, commissions, expenses, products, staff housing, mobile money closing and weekly cash close." },
+      { title: "Second Business Module", description: "Jobs from quotation through purchasing and delivery to invoice, with PDF documents and staff cash advances." },
+      { title: "Approval Engine", description: "Approval steps depend on amount, margin or service line. Approvers can delegate, and nobody can approve their own request." },
+      { title: "Reports", description: "Seven report pages covering daily, monthly and yearly figures, services and staff performance." },
+      { title: "One-Script Deployment", description: "Builds the containers, runs migrations, checks the site is up and can redeploy an earlier version." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Vue 3", "Vite", "Vuetify", "Pinia", "Casl", "unplugin-vue-router"] },
-      { category: "Backend", technologies: ["Laravel 12", "PHP-FPM", "Sanctum", "Queue Worker", "Scheduler"] },
-      { category: "Database", technologies: ["PostgreSQL 16", "Redis 7"] },
-      { category: "DevOps", technologies: ["Docker Compose (8 services)", "Nginx", "Bind-mount HMR", "Vite polling"] },
+      { category: "Frontend", technologies: ["Vue 3", "Vuetify", "Pinia", "ApexCharts"] },
+      { category: "Backend", technologies: ["Laravel 12", "PHP", "Sanctum"] },
+      { category: "Database", technologies: ["PostgreSQL", "Redis"] },
+      { category: "DevOps", technologies: ["Docker Compose", "Nginx"] },
     ],
     challenges: [
-      "Designing a ledger contract that stays cheap when modules are in-process and can flip to an internal API when they split out later: solved by exposing Core/Finance as a PHP service class any module injects.",
-      "Two auth realms without duplicating users: role membership + cookie-origin separation gate which frontend a login can enter, enforced at the controller.",
-      "Keeping Vuexy vendor code upgrade-safe: @core/ is treated as a vendor drop; layout tweaks go through @layouts/ forks or wrappers, never edit-in-place.",
-      "Mobile-first ops UI where tables convert to compact card lists on phones, filter bars wrap 1 → 2 → full row, and the navbar drops selectors below sm.",
+      "Older salon records were missing from the new ledger: a command with a dry-run mode posts them without changing account balances.",
+      "Recording each payment's commission, material cost and what the salon keeps.",
     ],
     outcomes: [
-      "Live in production at masterssalon.shop serving a real salon business in Kampala.",
-      "20+ operational pages already shipping (payments, services, departments, staff, expenses, commissions, weekly close, products, assets, housing, mobile money, accounts, reports, settings, branches, sections, users, dashboard).",
-      "One shared Laravel API serves both realms via per-prefix route groups.",
-      "New tenant onboarding = swap two env vars and one PNG: proven whitelabel path.",
+      "Live at masterssalon.shop",
+      "A second business now runs on the same ledger",
+    ],
+  },
+  {
+    id: 13,
+    title: "ShopManager",
+    subtitle: "Multi-Branch Retail & Repair OS",
+    role: "Solo developer, end to end",
+    status: "Live for Hawali Phone Services at hawaliphoneservicecenter.com.",
+    date: "2026 - Present",
+    description: "A shop system for phone repair and accessories businesses: sales that work offline, repairs, stock across branches and a storefront customers can install.",
+    fullDescription: `ShopManager runs the till, the repair desk and the stock room for a phone business with several branches. Customers get their own side: browse, order, request a repair and follow it on one tracking page.
+
+I designed and built it alone. Pages and server actions query the database directly, so there is no separate data API to maintain.`,
+    image: shopmanagerImg,
+    tags: ["Next.js 16", "React 19", "Prisma", "PostgreSQL", "TypeScript", "PWA", "Tailwind"],
+    category: "saas",
+    github: "https://github.com/kasasa22/Multi-Branch-Business-Management-Platform",
+    webapp: "https://hawaliphoneservicecenter.com",
+    liveLinks: [
+      { label: "Live Site", url: "https://hawaliphoneservicecenter.com" },
+      { label: "GitHub Repo", url: "https://github.com/kasasa22/Multi-Branch-Business-Management-Platform" },
+    ],
+    features: [
+      { title: "Offline Sales", description: "Sales queue in the browser when the internet drops and sync every 15 seconds. Each sale carries its own ID, so nothing is recorded twice." },
+      { title: "Repair Workflow", description: "Customers approve or reject quotes online. Delivery writes the sale, its lines and the payment in one transaction." },
+      { title: "Tamper-Evident Audit Log", description: "A PostgreSQL trigger links every entry to the one before it with a hash, and other triggers reject edits and deletes." },
+      { title: "Branch Stock Transfers", description: "Request, approval, dispatch and receipt, with stock returned if a transfer is cancelled on the way." },
+      { title: "Stock Counts", description: "Compares what was counted with what should be there, corrects the stock and reports losses by branch." },
+      { title: "Discount Rules", description: "Offers based on cart size, lifetime spend or number of purchases, recalculated by the server at checkout." },
+    ],
+    techStack: [
+      { category: "Frontend", technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"] },
+      { category: "Backend", technologies: ["Server Actions", "Auth.js", "Prisma 6"] },
+      { category: "Database", technologies: ["PostgreSQL"] },
+      { category: "Offline", technologies: ["Dexie", "IndexedDB", "Service Worker"] },
+    ],
+    challenges: [
+      "Selling through internet cuts without duplicate or lost sales",
+      "Reducing eight repair statuses to four on existing data, with every record mapped to its new status",
+    ],
+    outcomes: [
+      "Live for a phone repair and accessories shop in Uganda",
+      "50+ server actions covering sales, repairs, stock and customers",
+    ],
+  },
+  {
+    id: 18,
+    title: "QuickRentals",
+    subtitle: "Rental Management SaaS for Landlords",
+    role: "Builder and operator",
+    status: "Live at rentals.quickduuka.com.",
+    date: "2026 - Present",
+    description: "Landlords manage branches, houses, tenants, invoices, rent payments and expenses from a phone or computer. Part of the Quick Duuka family.",
+    fullDescription: `Landlords with several properties often track rent in notebooks and messages. QuickRentals puts every branch, house and tenant in one place, sends the invoices each month and shows what each property really earns.
+
+It runs as its own Laravel application and shares billing with Quick Duuka through an internal service API.`,
+    image: quickRentalsImg,
+    tags: ["Laravel 13", "PostgreSQL", "PWA", "Mobile Money", "SMS"],
+    category: "saas",
+    webapp: "https://rentals.quickduuka.com",
+    liveLinks: [{ label: "Live Site", url: "https://rentals.quickduuka.com" }],
+    features: [
+      { title: "Automatic Rent Cycle", description: "On the first of each month every active tenant with a house gets one itemised invoice. Recording a payment emails a receipt with the remaining balance." },
+      { title: "Shared Billing", description: "Plans, trials and mobile money payments run through Quick Duuka. If billing is unreachable, landlords keep working." },
+      { title: "Landlord Isolation", description: "Records are scoped to their landlord, and branch staff only see their own branch." },
+      { title: "Owner-Defined Roles", description: "Owners build roles from 37 permissions that control which sections and actions each person gets." },
+      { title: "Sign-up Protection", description: "Bot traps, rate limits and emailed codes screen new accounts before billing starts." },
+    ],
+    techStack: [
+      { category: "Backend", technologies: ["Laravel 13", "PHP 8.3"] },
+      { category: "Frontend", technologies: ["Blade", "Bootstrap 5", "PWA"] },
+      { category: "Database", technologies: ["PostgreSQL"] },
+      { category: "Messaging", technologies: ["SMTP", "Africa's Talking"] },
+    ],
+    challenges: ["Keeping house occupancy correct as tenants move: it follows the tenant record, and a nightly job repairs any drift."],
+    outcomes: ["Live in production with subscription billing through Quick Duuka"],
+  },
+  {
+    id: 21,
+    title: "Casa Moda Collections",
+    subtitle: "Men's Fashion Online Shop & Management",
+    role: "Solo developer, end to end",
+    status: "Live at casamodacollections.shop.",
+    date: "Nov 2026 - Present",
+    description:
+      "An online shop for a men's fashion store in Kyanja, Kampala. Customers browse and order on WhatsApp, and the owner runs the catalogue from an admin area.",
+    fullDescription: `Casa Moda sells formal wear, smart casual and shoes from its shop in Kyanja. The website shows the collection by category, with sizes, colours and prices, and turns a choice into a ready-to-send WhatsApp order.
+
+Behind it is a management area where the owner and staff add products, upload photos, organise collections and control who has access. The shop installs on a phone like an app and still opens when the connection drops.`,
+    image: casaModaImg,
+    tags: ["Next.js 16", "Prisma", "Supabase", "Tailwind CSS", "PWA"],
+    category: "web app",
+    webapp: "https://www.casamodacollections.shop",
+    liveLinks: [{ label: "Live Site", url: "https://www.casamodacollections.shop" }],
+    features: [
+      { title: "WhatsApp Ordering", description: "Customers pick a size and colour, then send the order as a pre-filled WhatsApp message." },
+      { title: "Product Management", description: "Create, edit, hide and search products. Photos are compressed in the browser and uploaded straight to storage." },
+      { title: "Owner and Staff Accounts", description: "Staff manage the catalogue and only owners manage the team. A password change signs that person out on every device." },
+      { title: "Installable Shop", description: "A service worker adds offline support and an install prompt suited to each device." },
+      { title: "Local Search", description: "Structured data for the store and each product, with an automatic sitemap, helps shoppers in Kampala find it." },
+    ],
+    techStack: [
+      { category: "Frontend", technologies: ["Next.js 16", "React", "Tailwind CSS 4", "shadcn/ui"] },
+      { category: "Data", technologies: ["Prisma", "Supabase Postgres", "Supabase Storage"] },
+      { category: "Hosting", technologies: ["Vercel"] },
+    ],
+    challenges: ["Sharing one database project with other sites safely: the shop has its own schema and photo storage, and a guard script blocks commands that could reset the rest."],
+    outcomes: ["Live and presenting a real shop's collection online"],
+  },
+  {
+    id: 20,
+    title: "Starlight Homes",
+    subtitle: "Short-Stay Booking Website, Kampala",
+    role: "Solo developer, end to end",
+    status: "Live at starlight-homes.vercel.app.",
+    date: "Dec 2026",
+    description:
+      "Guests see live availability for furnished homes in Kyanja and Bukoto, get a total for their dates and book on WhatsApp.",
+    fullDescription: `Starlight Homes rents furnished apartments and studios by the night. Each stay has its own page with photos, prices, house rules and a live calendar, and booking opens a pre-filled WhatsApp message.
+
+Owners and staff manage stays, photos and bookings from an admin area. A saved booking removes those nights from the public calendar straight away.`,
+    image: starlightImg,
+    tags: ["Next.js 16", "Prisma", "Supabase", "Tailwind CSS"],
+    category: "web app",
+    webapp: "https://starlight-homes.vercel.app",
+    liveLinks: [{ label: "Live Site", url: "https://starlight-homes.vercel.app" }],
+    features: [
+      { title: "Live Calendar", description: "Booked and free nights per stay, without exposing guest names or phone numbers." },
+      { title: "WhatsApp Booking", description: "Dates and total are worked out on the page, then sent as a ready-to-go message." },
+      { title: "Owner Admin", description: "Stays, photos, bookings and blocked dates managed without a developer." },
+    ],
+    techStack: [
+      { category: "Frontend", technologies: ["Next.js 16", "React 19", "Tailwind CSS 4"] },
+      { category: "Data", technologies: ["Prisma", "Supabase Postgres", "Supabase Storage"] },
+      { category: "Hosting", technologies: ["Vercel"] },
+    ],
+    challenges: ["Preventing double bookings when two admins save at once: each booking re-checks for overlaps inside a serializable transaction."],
+    outcomes: ["Live, with bookings sent through WhatsApp"],
+  },
+  {
+    id: 19,
+    title: "Abasajja Construction",
+    subtitle: "House Plans Catalogue & Company Website",
+    role: "Sole developer of the Laravel site",
+    status: "Live at abasajjaconstructioncompany.com.",
+    date: "Mar - Aug 2026",
+    description: "A construction company's website where clients browse ready house plans by size, style and category, then ask for a quote or a custom design.",
+    fullDescription: `Abasajja Construction designs and builds homes in Uganda. The site lets clients search ready-made house plans, choose a package and send an itemised enquiry on WhatsApp.
+
+I rebuilt it in Laravel, starting from the branding and page ideas of an earlier React version by another developer.`,
+    image: abasajjaConstructionImg,
+    tags: ["Laravel 12", "Filament", "Tailwind CSS", "Docker"],
+    category: "web app",
+    webapp: "https://www.abasajjaconstructioncompany.com",
+    liveLinks: [{ label: "Live Site", url: "https://www.abasajjaconstructioncompany.com" }],
+    features: [
+      { title: "Plan Search", description: "Instant filters for category, bedrooms, budget and size, which the menus can open already set." },
+      { title: "Enquiry Cart", description: "Clients collect plan packages and send them as one WhatsApp message." },
+      { title: "Admin Area", description: "The team manages its gallery, blog, staff profiles and testimonials in Filament." },
+    ],
+    techStack: [
+      { category: "Backend", technologies: ["Laravel 12", "PHP 8.3", "Filament 5"] },
+      { category: "Frontend", technologies: ["Blade", "Alpine.js", "Tailwind CSS 4"] },
+      { category: "Hosting", technologies: ["Docker", "Nginx"] },
+    ],
+    challenges: ["Keeping large project photos sharp and well framed across phones and desktops"],
+    outcomes: [
+      "Live at abasajjaconstructioncompany.com",
     ],
   },
   {
     id: 1,
     title: "SchoolBooks",
-    subtitle: "School Management Platform (Multi-Tenant)",
-    date: "2024 - Present",
+    subtitle: "School Management Platform",
+    role: "Full-stack developer on a team, diocese features",
+    status: "Live at schoolbooks.app.",
+    date: "Mar - Jun 2026",
     description:
-      "A multi-tenant school management platform used by real institutions in Uganda: subdomains per school, student records, fees, attendance and reporting.",
-    fullDescription: `SchoolBooks is a production school-management SaaS with a per-school tenant model (each school gets its own subdomain, e.g. uecd.schoolbooks.app) covering student and staff records, fee tracking, attendance and academic reporting for administrators, teachers and parents.`,
+      "A school management platform used in Uganda. I joined the team to build the side that lets a diocese oversee all of its schools.",
+    fullDescription: `SchoolBooks was already running when I joined: other developers built the core school system from 2022. A diocese runs many schools, and it needed one place to see them all.
+
+I created the diocese dashboard and wrote much of the API behind it, then added messaging between schools and their diocese. A teammate has since extended the dashboard.`,
     image: schoolbookImg,
-    tags: ["Vue.js", "Laravel", "PostgreSQL", "Multi-tenant", "SaaS"],
+    tags: ["React", "Node.js", "Express", "PostgreSQL", "Docker"],
     category: "saas",
     github: "https://github.com/kasasa22",
     webapp: "https://schoolbooks.app/",
     liveLinks: [
       { label: "Main App", url: "https://schoolbooks.app/" },
-      { label: "UECD Tenant", url: "https://uecd.schoolbooks.app/" },
+      { label: "Diocese Portal", url: "https://uecd.schoolbooks.app/" },
     ],
     features: [
-      { title: "Per-school Tenancy", description: "Each institution runs on its own subdomain with isolated data, branding and user base." },
-      { title: "Role-based Access", description: "Distinct portals and permissions for admins, teachers, students and parents." },
-      { title: "Fees, Attendance & Reports", description: "End-to-end tracking of finances, attendance and academic performance with printable reports." },
+      { title: "Diocese Dashboard", description: "Created the portal where a diocese follows enrolment, attendance, teachers, class performance and exam results across its schools." },
+      { title: "Bulk School Registration", description: "Register many schools from one Excel template. Each school is saved in its own transaction, and rows that fail are reported." },
+      { title: "School and Diocese Messaging", description: "Inbox, compose and message details in the school app, with the endpoints and database fields behind them." },
+      { title: "Lesson Plans and Resources", description: "Diocese staff review and approve lesson plans, one by one or in bulk, and share teaching resources by class and subject." },
+      { title: "Fairer Report Card Ranking", description: "Updated the ranking to compare average aggregate and subjects attempted, so a student who sat fewer papers is not placed higher by mistake." },
+      { title: "Automated Deployment", description: "Added Docker images and GitHub Actions deployment for the API, both web apps and the database migrations." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Vue.js", "Tailwind CSS"] },
-      { category: "Backend", technologies: ["Laravel", "PHP", "REST APIs"] },
-      { category: "Database", technologies: ["PostgreSQL / MySQL", "Multi-tenant schema"] },
+      { category: "Frontend", technologies: ["React", "Ant Design", "Vite", "Recharts"] },
+      { category: "Backend", technologies: ["Node.js", "Express", "Sequelize"] },
+      { category: "Database", technologies: ["PostgreSQL", "Laravel migrations"] },
+      { category: "DevOps", technologies: ["Docker", "Nginx", "GitHub Actions"] },
     ],
     challenges: [
-      "Isolating tenant data cleanly across subdomains",
-      "Designing role-driven UI that works for admins, teachers and parents",
+      "Adding a level above the school to a system designed around single schools",
+      "Registering many schools at once without one bad row blocking the rest",
     ],
     outcomes: [
-      "Adopted by real schools in Uganda and live on schoolbooks.app",
-      "Per-school subdomains active in production",
-    ],
-  },
-  {
-    id: 15,
-    title: "RIMS",
-    subtitle: "National Research & Innovation Management System",
-    date: "2026 - Present",
-    description:
-      "A national platform linking universities, regional innovation hubs, innovators, researchers, industry and funders in Uganda, built for Interlet Limited and the Ministry of ICT.",
-    fullDescription: `RIMS gives government a coordinating layer over the national research and innovation ecosystem: regional innovation hubs, programmes, accreditation, judging and national directories on one shared record that belongs to the innovator.
-
-It is a modular monolith: one Django 6 + DRF project of self-contained apps (accounts, settings, registry, workflow, access grants, RBAC, entities, media) served to a React + Vite single-page app behind nginx.`,
-    image: rimsImg,
-    tags: ["Django", "DRF", "React", "PostgreSQL", "Playwright"],
-    category: "web app",
-    github: "https://github.com/kasasa22",
-    webapp: "https://rims.interlet.net",
-    liveLinks: [{ label: "Live Site", url: "https://rims.interlet.net" }],
-    features: [
-      { title: "Secure Sign-in", description: "Social sign-in with Google and Microsoft over OIDC, email-code attendee sign-in, CAPTCHA on public forms and login throttling from recorded attempts." },
-      { title: "Audited Impersonation", description: "Read-only, cookie-based view-as for administrators, attributed and visible in the audit trail." },
-      { title: "Governance Workflows", description: "Committee queues for accreditation and restoration requests, programme targeting by entity type and region, and lifecycle guards on enrolment, events and judging." },
-      { title: "Admin & Public Directories", description: "Bulk suspend, reactivate, approve and export on users, a public feedback inbox, and live hub directories and profiles." },
-    ],
-    techStack: [
-      { category: "Backend", technologies: ["Django 6", "Django REST Framework", "Python"] },
-      { category: "Frontend", technologies: ["React 18", "Vite"] },
-      { category: "Database", technologies: ["PostgreSQL 16"] },
-      { category: "Testing & DevOps", technologies: ["Playwright", "pytest", "nginx", "gunicorn"] },
-    ],
-    challenges: [
-      "Scope- and state-checked permissions so committee members only act on records in their remit",
-      "Keeping sessions valid across reloads with cookie auth, CSRF and a silent refresh of the current user",
-    ],
-    outcomes: [
-      "Live at rims.interlet.net for Uganda's research and innovation ecosystem",
-      "Playwright end-to-end specs covering feedback, inbox, CAPTCHA, bulk actions and social sign-in",
+      "Diocese dashboard merged and extended by the team",
+      "Four codebases set up to deploy automatically from their main branch",
     ],
   },
   {
     id: 2,
-    title: "Seeta Old Students League",
-    subtitle: "Community Portal & Events Platform",
-    date: "2025",
-    description:
-      "The official platform for the Seeta Old Students League: alumni directory, news, events and community engagement in one place.",
-    fullDescription: `A community and events portal built for the Seeta Old Students League. Focused on alumni engagement: clean, responsive presentation and admin-managed content for news, events and members.`,
+    title: "Seeta League",
+    subtitle: "Alumni Football League Platform",
+    role: "Sole developer",
+    status: "Live at seetaleague.org.",
+    date: "Oct 2025 - Aug 2026",
+    description: "The website and management system for an alumni football league: fixtures, results, standings, player profiles, statistics and team registration.",
+    fullDescription: `Seeta League runs a football championship for former students. Fans follow fixtures, results and the table, captains register their squads, and organisers run the season from an admin area.
+
+The interface began from a generated starter project. I built the league system on top of it and moved it from one season to several.`,
     image: seetaleagueImg,
-    tags: ["Vue.js", "Laravel", "MySQL", "REST APIs"],
+    tags: ["Next.js", "Supabase", "PostgreSQL", "TypeScript", "Tailwind CSS"],
     category: "web app",
     github: "https://github.com/kasasa22",
     webapp: "https://www.seetaleague.org/",
     liveLinks: [{ label: "Live Site", url: "https://www.seetaleague.org/" }],
     features: [
-      { title: "Alumni Directory", description: "Searchable directory with profile management for verified alumni." },
-      { title: "News & Events", description: "Admin-managed content pipeline for news posts, upcoming events and registrations." },
-      { title: "Responsive UX", description: "Mobile-first responsive design optimised for casual community browsing." },
+      { title: "Automatic Standings", description: "A PostgreSQL trigger rebuilds the season's table whenever a result is added, edited or deleted." },
+      { title: "Captain Registration", description: "Captains register their team and players with logos and photos, with a deadline for player registration." },
+      { title: "Statistics Centre", description: "Top scorers, assists, clean sheets, form, points progression and player comparison." },
+      { title: "Multiple Seasons", description: "Past seasons stay viewable while a new one runs." },
+      { title: "AI-Drafted Match Reports", description: "Reports and round-ups drafted from recorded results and scorers." },
+      { title: "League Administration", description: "Score and event entry, finances, messaging, activities and PDF export, controlled by roles." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Vue.js", "Tailwind CSS"] },
-      { category: "Backend", technologies: ["Laravel", "PHP"] },
+      { category: "Frontend", technologies: ["Next.js 14", "React 18", "TypeScript", "Tailwind CSS"] },
+      { category: "Backend", technologies: ["Supabase", "PostgreSQL", "Row-Level Security"] },
+      { category: "Hosting", technologies: ["Vercel"] },
     ],
-    challenges: ["Balancing admin flexibility with a simple public-facing UX"],
-    outcomes: ["Live and serving the Seeta Old Students community"],
-  },
-  {
-    id: 3,
-    title: "Abasajja Group of Companies",
-    subtitle: "Corporate Website & CMS",
-    date: "2025",
-    description:
-      "Corporate website for Abasajja Group of Companies: multi-service business showcase with a content management backend.",
-    fullDescription: `A corporate website built for Abasajja Group of Companies, presenting their subsidiaries, services and contact channels with a lightweight CMS for the team to update content without redeployment.`,
-    image: abasajjaImg,
-    tags: ["Vue.js", "Laravel", "Tailwind CSS"],
-    category: "web app",
-    github: "https://github.com/kasasa22",
-    webapp: "https://www.abasajjagroupofcompanies.com/",
-    liveLinks: [{ label: "Live Site", url: "https://www.abasajjagroupofcompanies.com/" }],
-    features: [
-      { title: "Company Showcase", description: "Presents multiple subsidiaries and services with clear structure and brand tone." },
-      { title: "Lightweight CMS", description: "Admin-managed content sections so non-developers can keep the site fresh." },
-      { title: "Contact & Lead Capture", description: "Contact forms wired to internal notifications for new inquiries." },
+    challenges: [
+      "Keeping every season's table correct when old results are edited",
     ],
-    techStack: [
-      { category: "Frontend", technologies: ["Vue.js", "Tailwind CSS"] },
-      { category: "Backend", technologies: ["Laravel", "PHP"] },
+    outcomes: [
+      "Live and covering several seasons of the league",
     ],
-    challenges: ["Presenting multiple business units without cluttering the top-level UX"],
-    outcomes: ["Live corporate presence at abasajjagroupofcompanies.com"],
   },
   {
     id: 4,
-    title: "AirQo Beacon: IoT Device Monitoring",
-    subtitle: "Real-time Monitoring for 700+ Air Quality Sensors",
-    date: "Jan 2025 - Jul 2025",
-    description:
-      "Ground-up IoT device monitoring platform for AirQo achieving 99.5% real-time visibility across 700+ sensors, with automated ETL and root-cause alerting.",
-    fullDescription: `Built from scratch for AirQo (a leading African air-quality network), this system provides real-time visibility, automated ETL and proactive alerting for a fleet of 700+ deployed sensors. Cut troubleshooting time from 3 hours to 15 minutes and lifted first-visit fix rate from 40% to 85%.`,
+    title: "AirQo Beacon",
+    subtitle: "Air-Quality Device Monitoring",
+    role: "Main developer, small team",
+    date: "Jan 2025 - Sep 2025",
+    description: "A monitoring platform for AirQo's air-quality devices: it collects their readings, scores their health and shows which ones need attention.",
+    fullDescription: `AirQo measures air quality through devices spread across many locations, and a device that stops reporting leaves a gap in the data. Beacon collects status and readings, works out how healthy each device is and flags the ones at risk.
+
+I was the main developer of the first version, then built its backend service inside AirQo's own shared API repository.`,
     image: airqoBeaconImg,
-    tags: ["Python", "Apache Airflow", "PostgreSQL", "IoT", "ETL"],
+    tags: ["Python", "Apache Airflow", "FastAPI", "PostgreSQL", "Next.js"],
     category: "data",
     github: "https://github.com/kasasa22",
     webapp: "https://airqo.net/products/beacon",
     liveLinks: [{ label: "AirQo Beacon Product", url: "https://airqo.net/products/beacon" }],
     diagramKey: "airqo",
     features: [
-      { title: "Real-time Visibility", description: "99.5% real-time visibility across 700+ IoT sensors deployed in the field." },
-      { title: "Airflow ETL", description: "Fault-tolerant ETL DAGs with retry and dead-letter handling for reliable ingestion at scale." },
-      { title: "Optimized PostgreSQL", description: "Indexing and partitioning reduced query latency by 60%, powering the ops dashboard." },
-      { title: "Root-cause Alerting", description: "Proactive alerts with automated diagnosis cut troubleshooting from 3h to 15m and raised first-visit fix rate 40% → 85%." },
+      { title: "Data Pipelines", description: "Airflow jobs load device details and readings into PostgreSQL, with timeouts, retries and duplicate checks." },
+      { title: "Device Health Scoring", description: "Hourly jobs score uptime and data completeness, and flag risk from battery, signal and uptime trends." },
+      { title: "Fault Detection", description: "Checks find devices that stopped sending data, changed status or went inactive." },
+      { title: "Beacon API", description: "A FastAPI and SQLModel service covering devices, sites, data transmission and network performance." },
+      { title: "Dashboard Pages", description: "Device list, map, device details and site analytics in Next.js." },
     ],
     techStack: [
-      { category: "Data", technologies: ["Python", "Apache Airflow"] },
+      { category: "Data", technologies: ["Python", "Apache Airflow", "dbt"] },
+      { category: "API", technologies: ["FastAPI", "SQLModel"] },
       { category: "Database", technologies: ["PostgreSQL"] },
-      { category: "API", technologies: ["REST APIs"] },
+      { category: "Frontend", technologies: ["Next.js", "TypeScript"] },
     ],
     challenges: [
-      "Handling noisy real-world sensor data at scale",
-      "Building alerting that surfaces root cause, not just symptoms",
+      "Handling missing and repeated sensor readings, and showing times consistently in East Africa Time",
+      "Turning battery, signal and uptime trends into a simple risk level for each device",
     ],
     outcomes: [
-      "99.5% real-time visibility across 700+ sensors",
-      "60% query latency reduction",
-      "First-visit fix rate up from 40% to 85%",
+      "Backend service merged into AirQo's shared API repository",
     ],
   },
   {
     id: 5,
     title: "AIBOS Fact-Verification Platform",
+    role: "Software engineer",
     subtitle: "Multimodal AI Fact-Check + Misinformation Graph",
-    date: "Dec 2024 - Present",
+    date: "Dec 2024 - Mar 2026",
     description:
       "AI agents and multimodal (text, image, audio, video) fact-verification with a Neo4j misinformation graph on GCP: 40% reduction in misinformation reach.",
     fullDescription: `A production AI platform combining LLM agents (Dify + Ollama), the Google Gemini API and PyTorch for multimodal fact verification. Ingestion pipelines process 1,000+ social media URLs weekly, and Neo4j network analysis maps misinformation propagation, influencer and bot clusters. Deployed on GCP with Terraform-managed infrastructure.`,
@@ -660,11 +885,13 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
   {
     id: 6,
     title: "Football Team Management System",
-    subtitle: "Full-Stack Sports Management",
-    date: "2024",
-    description:
-      "Containerized 4-service app for managing football teams, players, payments and match statistics with PDF reporting.",
-    fullDescription: `A comprehensive containerized full-stack system for club administration: player registration, flexible payment tracking, match scheduling and PDF reporting.`,
+    subtitle: "Club Payments and Records",
+    role: "Main developer, full stack",
+    date: "2025",
+    description: "A club management app for players, fees and match days, with payment reports that carry each player's unpaid balance forward.",
+    fullDescription: `Football clubs collect annual, monthly, pitch and match-day fees, often on paper. This system records who has paid, carries arrears into the next month and gives the treasurer reports to print.
+
+The interface began from a generated starter project. I built the backend, database and reporting.`,
     image: footballImg,
     tags: ["Next.js", "FastAPI", "PostgreSQL", "Docker"],
     category: "web app",
@@ -672,27 +899,32 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
     webapp: "",
     liveLinks: [],
     features: [
-      { title: "Full-Stack Development", description: "Docker Compose orchestrating 4 services: Next.js frontend, FastAPI backend, PostgreSQL, pgAdmin. UUID keys, 10+ indexes, triggers, cascading FKs." },
-      { title: "Payment & Reporting", description: "Four payment types (Annual, Monthly, Pitch, Match-day). PDF export using jspdf-autotable with advanced filtering and player search." },
-      { title: "DevOps", description: "Resource limits per container, health checks, hot-reload dev environment, persistent postgres_data volumes." },
+      { title: "Arrears Carried Forward", description: "Monthly and pitch fee reports include each player's unpaid balance from earlier months." },
+      { title: "Fees per Player", description: "Annual, monthly, pitch and match-day fees set for each player, with upcoming and overdue payments on the dashboard." },
+      { title: "Reports", description: "Annual, monthly, pitch, match-day and daily reports with search, filters and a print layout." },
+      { title: "Roles", description: "Admin, manager, treasurer and viewer accounts." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Next.js 14", "React 18"] },
-      { category: "Backend", technologies: ["FastAPI", "Uvicorn"] },
-      { category: "Database", technologies: ["PostgreSQL", "Triggers", "Indexes"] },
-      { category: "DevOps", technologies: ["Docker Compose", "pgAdmin"] },
+      { category: "Frontend", technologies: ["Next.js 15", "React 19", "TypeScript"] },
+      { category: "Backend", technologies: ["FastAPI", "SQLAlchemy 2"] },
+      { category: "Database", technologies: ["PostgreSQL 15"] },
+      { category: "DevOps", technologies: ["Docker Compose"] },
     ],
-    challenges: ["Flexible payment structures per player and payment type"],
-    outcomes: ["Reduced manual payment tracking time by 80%"],
+    challenges: [
+      "Fees differ by player and by type, so balances are worked out per person",
+    ],
+    outcomes: [
+      "Later rebuilt as a single Next.js application",
+    ],
   },
   {
     id: 7,
-    title: "E-Commerce Inventory System",
-    subtitle: "Real-time Inventory + RBAC",
-    date: "2024",
-    description:
-      "Inventory management with automatic profit/loss, real-time stock updates, 3-tier RBAC and printable reports, backed by Supabase RLS.",
-    fullDescription: `An inventory management system for retail with real-time stock tracking, automated profit/loss and comprehensive reporting. Uses a 3-tier RBAC model (Superadmin / Admin / Seller) backed by Supabase Postgres with Row-Level Security.`,
+    title: "Shop Inventory & Cash Management",
+    subtitle: "Stock, Debtors and Daily Cash",
+    role: "Solo developer, end to end",
+    date: "Nov 2025 - Feb 2026",
+    description: "A back-office system for a shop: sales and stock, profit, debtors and creditors, banking and a daily cash report.",
+    fullDescription: `At the end of the day a shop owner needs one answer: does the cash match the sales? This system records sales, debts, expenses and bank deposits, then works out how much cash should be there.`,
     image: ecommerceImg,
     tags: ["Vue 3", "Pinia", "Supabase", "Tailwind CSS", "PostgreSQL"],
     category: "web app",
@@ -700,25 +932,30 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
     webapp: "https://e-commerce-website-one-ashen.vercel.app/",
     liveLinks: [{ label: "Live Demo", url: "https://e-commerce-website-one-ashen.vercel.app/" }],
     features: [
-      { title: "Business Logic & RBAC", description: "Automatic profit/loss, real-time stock updates, low-stock alerts (≤ 10 units), and 3-tier role-based access control." },
-      { title: "Reporting & Analytics", description: "Printable daily, monthly, yearly sales reports with aggregated profit/loss." },
-      { title: "Supabase + RLS", description: "PostgreSQL with Row-Level Security policies enforcing role-based data access." },
+      { title: "Daily Cash Report", description: "Carries the opening balance forward and works out expected cash, to compare with what was counted." },
+      { title: "Debtors and Creditors", description: "Part payments, running balances and payment history." },
+      { title: "Sales, Stock and Profit", description: "Each sale checks stock, reduces it and records the profit. Editing a past sale puts the original stock back first." },
+      { title: "Roles in the Database", description: "Superadmin, admin and seller access applied in the app and by PostgreSQL policies." },
     ],
     techStack: [
-      { category: "Frontend", technologies: ["Vue 3", "Composition API", "Pinia", "Tailwind CSS"] },
+      { category: "Frontend", technologies: ["Vue 3", "Pinia", "Tailwind CSS", "Vite"] },
       { category: "Backend", technologies: ["Supabase", "PostgreSQL", "Row-Level Security"] },
     ],
-    challenges: ["Row-Level Security for multi-role data access"],
-    outcomes: ["Automated profit/loss calculations eliminating manual errors"],
+    challenges: [
+      "Correcting a past sale without corrupting stock or profit",
+    ],
+    outcomes: [
+      "Covers sales, debts, expenses and banking in one place",
+    ],
   },
   {
     id: 8,
     title: "Rental Management System",
     subtitle: "Property Management Solution",
-    date: "2024",
-    description:
-      "Property rental management for S/N Plaza: tenants, payment tracking, defaulter alerts and monthly reporting.",
-    fullDescription: `Built for property managers at S/N Plaza to automate tracking of defaulters and streamline rent collection with monthly reporting.`,
+    role: "Contributor, team of three",
+    date: "Apr - Sep 2024",
+    description: "A property rental system in PHP. I reworked its screens and reports on top of an existing application.",
+    fullDescription: `The core application was written by a colleague in 2023. I redesigned the main screens so they work on phones, built the reports page and prepared the Docker setup.`,
     image: rental,
     tags: ["PHP", "JavaScript", "AJAX", "MySQL"],
     category: "web app",
@@ -726,25 +963,30 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
     webapp: "",
     liveLinks: [],
     features: [
-      { title: "Tenant Management", description: "Complete tenant records, lease info, and payment history." },
-      { title: "Payment Tracking", description: "Automated tracking with overdue alerts and defaulter identification." },
-      { title: "Reporting", description: "Monthly and annual financial reports." },
+      { title: "Interface Rework", description: "Tenant, payment, expense, house and user screens redesigned with layouts that work on phones." },
+      { title: "Reports Page", description: "One page linking the payment, balance and expense reports." },
+      { title: "Docker Setup", description: "An image and compose file for running the application." },
     ],
     techStack: [
       { category: "Backend", technologies: ["PHP", "MySQL"] },
-      { category: "Frontend", technologies: ["JavaScript", "AJAX", "HTML/CSS"] },
+      { category: "Frontend", technologies: ["jQuery", "Bootstrap"] },
+      { category: "DevOps", technologies: ["Docker"] },
     ],
-    challenges: ["Efficient multi-property schema"],
-    outcomes: ["Automated tracking of payment defaulters"],
+    challenges: [
+      "Improving an existing PHP system without rewriting it",
+    ],
+    outcomes: [
+      "A consistent interface across the main screens",
+    ],
   },
   {
     id: 9,
     title: "Car Sales Management System",
     subtitle: "Dealership Management Platform",
+    role: "Solo developer",
     date: "2024",
-    description:
-      "Laravel-based dealership platform: vehicle inventory, full and installment payments, and customer transactions.",
-    fullDescription: `A Laravel system for a local car dealership handling the full sales lifecycle: inventory, full or installment payments and customer transactions.`,
+    description: "A dealership system for vehicle stock, full and installment sales, and profit on each car.",
+    fullDescription: `A car's real profit depends on more than its price: repairs, parking and broker fees all eat into it. This system tracks those costs per vehicle alongside full and installment sales. The interface uses a Bootstrap admin template.`,
     image: car,
     tags: ["Laravel", "PHP", "MySQL", "Bootstrap"],
     category: "web app",
@@ -752,16 +994,21 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
     webapp: "",
     liveLinks: [],
     features: [
-      { title: "Vehicle Inventory", description: "Vehicle details, specifications, pricing and availability." },
-      { title: "Payment Management", description: "Full and installment plans with tracking." },
-      { title: "Customer Transactions", description: "Complete customer history and documentation." },
+      { title: "Sales in One Step", description: "A sale is recorded, the car is marked as sold and the activity is logged in one transaction." },
+      { title: "Installments", description: "Each payment reduces the balance on both the sale and the vehicle." },
+      { title: "Profit per Vehicle", description: "A monthly report covering purchase price, expenses, parking and broker fees." },
     ],
     techStack: [
-      { category: "Backend", technologies: ["Laravel", "PHP"] },
+      { category: "Backend", technologies: ["Laravel 11", "PHP 8.2"] },
+      { category: "Frontend", technologies: ["Blade", "Bootstrap"] },
       { category: "Database", technologies: ["MySQL"] },
     ],
-    challenges: ["Flexible installment payment calculations"],
-    outcomes: ["Simplified dealership operations"],
+    challenges: [
+      "Keeping sale and vehicle balances in step as installments come in",
+    ],
+    outcomes: [
+      "Shows the true cost and profit of each car",
+    ],
   },
   {
     id: 10,
@@ -793,10 +1040,10 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
     id: 11,
     title: "Tours and Travel Website",
     subtitle: "Travel Booking Platform",
+    role: "Solo developer, from a template",
     date: "2024",
-    description:
-      "Tour packages, online booking and communication with travel operators, built for a local tour company.",
-    fullDescription: `A comprehensive travel booking platform showcasing tour packages with online booking and direct communication with operators.`,
+    description: "A marketing website for a tour company, adapted from a Bootstrap template with the company's branding, services and packages.",
+    fullDescription: `A website for a local tour company. I adapted a ready-made Bootstrap template with its branding, services, tour packages and photo gallery, and wrote the contact form that emails enquiries to the team.`,
     image: travel,
     tags: ["HTML", "CSS", "JavaScript", "PHP"],
     category: "web app",
@@ -804,16 +1051,19 @@ It is a modular monolith: one Django 6 + DRF project of self-contained apps (acc
     webapp: "",
     liveLinks: [],
     features: [
-      { title: "Tour Packages", description: "Detailed itineraries and pricing." },
-      { title: "Booking System", description: "Online booking with date selection and customer info." },
-      { title: "Communication", description: "Direct contact with company reps for customizations." },
+      { title: "Tour Packages", description: "An overview of the company's trips and services." },
+      { title: "Contact Form", description: "Checks each enquiry and emails it to the company." },
     ],
     techStack: [
       { category: "Frontend", technologies: ["HTML", "CSS", "JavaScript"] },
       { category: "Backend", technologies: ["PHP"] },
     ],
-    challenges: ["Engaging visual presentation of destinations"],
-    outcomes: ["Streamlined booking process"],
+    challenges: [
+      "Fitting the company's own content into a template",
+    ],
+    outcomes: [
+      "A complete marketing site for the company",
+    ],
   },
   {
     id: 12,

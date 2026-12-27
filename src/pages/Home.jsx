@@ -6,6 +6,7 @@ import Services from "../components/sections/Services";
 import Skills from "../components/sections/Skills";
 import Experience from "../components/sections/Experience";
 import Projects from "../components/sections/Projects";
+import Activity from "../components/sections/Activity";
 import Education from "../components/sections/Education";
 import Contact from "../components/sections/Contact";
 
@@ -66,12 +67,13 @@ const Home = () => {
         <link rel="canonical" href="https://kasasalivingstonetrevor.me" />
       </Helmet>
       <Hero />
+      <Experience />
+      <Projects />
+      <Activity />
       <Services />
       <Wrapper>
         <Skills />
-        <Experience />
       </Wrapper>
-      <Projects />
       <Wrapper>
         <Education />
         <Contact />
